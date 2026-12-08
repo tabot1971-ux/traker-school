@@ -92,6 +92,16 @@ svg { display: block; }
 /* Layout */
 .app { min-height: 100vh; }
 .main { margin-left: var(--sidebar-w); min-width: 0; }
+.edu-notice {
+  padding: 6px 16px;
+  background: #fff7ed;
+  color: #92400e;
+  border-bottom: 1px solid #fde68a;
+  font-size: 11.5px;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: .01em;
+}
 
 .sidebar {
   position: fixed;
@@ -1439,7 +1449,7 @@ body.modal-open { overflow: hidden; }
 
 @media print {
   .sidebar, .topbar, .bottom-nav, .drawer-overlay, .modal-overlay, .toast-root,
-  .notif-panel, .profile-panel, .no-print, .page-actions { display: none !important; }
+  .notif-panel, .profile-panel, .no-print, .page-actions, .edu-notice { display: none !important; }
   .main { margin: 0; }
   .page { max-width: none; padding: 0; }
   body { background: #fff; font-size: 12px; }
