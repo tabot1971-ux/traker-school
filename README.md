@@ -4,6 +4,8 @@
 
 Демо: https://tabot1971-ux.github.io/traker-school/
 
+![Первый запуск и финальная версия](screenshots/first-vs-final.png)
+
 ## Что внутри
 
 - дашборд руководителя с KPI, рисками и просрочками;
